@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: e720e0e4e23acf647b4f63519582ddd2
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 291337
-  packageName: FolderColor
-  packageVersion: 2.0
-  assetPath: Assets/FolderColor/Editor/ProjectAssetViewerCustomisation.cs
-  uploadId: 709671
+version https://git-lfs.github.com/spec/v1
+oid sha256:0174d0ee0500333ad1f6350c9ba345789804fb5669e832b4e7c2d3a8c2f104da
+size 441

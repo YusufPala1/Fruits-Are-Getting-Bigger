@@ -1,18 +1,3 @@
-fileFormatVersion: 2
-guid: 4ca6165ededeaa84fa32bb30b3efda94
-MonoImporter:
-  externalObjects: {}
-  serializedVersion: 2
-  defaultReferences: []
-  executionOrder: 0
-  icon: {instanceID: 0}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 291337
-  packageName: FolderColor
-  packageVersion: 2.0
-  assetPath: Assets/FolderColor/Editor/CustomWindowFileImage.cs
-  uploadId: 709671
+version https://git-lfs.github.com/spec/v1
+oid sha256:bafbc3aab32c0f04e23feaed6cc2165155095f4e098f19af79e73d697ed938dd
+size 431
