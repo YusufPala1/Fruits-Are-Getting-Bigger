@@ -10,8 +10,8 @@ architecture and a **ScriptableObject-driven** fruit progression system.
   merge into the next larger tier in the evolutionary chain and award
   tier-based points.
 * **9-Tier Fruit Progression:** Escalating fruit hierarchy configured via
-  data assets: `Blueberry` → `Strawberry` → `Lemon` → `Pear` → `Apple` →
-  `Banana` → `DragonFruit` → `PineApple` → `Watermelon`.
+  data assets:  `Strawberry` → `Lemon` → `Pear` → `Apple` →
+  `Banana` → `DragonFruit` → `PineApple` → `Watermelon` → `Blueberry` .
 * **Two-Slot Next-Fruit Queue:** Top-right HUD preview displays the next
   two randomized fruits (`FruitPicker`) so players can plan drops
   strategically.
